@@ -16,6 +16,14 @@ It outputs 5 types of patterns optimized for warping (geometric correction), foc
 - **Address Display**: Automatically assigns Excel-style labels like `A0`, `B1` to each cell for easy position identification.
 - **Interactive Interface**: Simple operation - just run the command and answer the prompts.
 
+<div style="display:flex; flex-wrap:nowrap; overflow-x:auto; gap:40px;">
+<img width="180" alt="grid_640x360_10x10_blocks" src="https://github.com/user-attachments/assets/b9f656f4-7113-4883-b52e-d3b404794677" />
+<img width="180" alt="grid_640x360_10x10_lines" src="https://github.com/user-attachments/assets/45f8f291-2b12-4077-863a-fbd1d46a88c8" />
+<img width="180" alt="grid_640x360_10x10_checker" src="https://github.com/user-attachments/assets/a58737f2-cd78-4963-b9f9-b32d204e8827" />
+<img width="180" alt="grid_640x360_10x10_circles" src="https://github.com/user-attachments/assets/2916f5a5-458c-4ecf-b131-ed526bdcefdf" />
+<img width="180" alt="grid_640x360_10x10_subdiv" src="https://github.com/user-attachments/assets/0adacf97-2ac1-4645-892d-c79e1f2cc834" />
+</div>
+
 ## Requirements
 
 - Python 3.x
